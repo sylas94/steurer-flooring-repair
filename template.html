@@ -32,7 +32,7 @@ h3{font-size:1.2rem;line-height:1.25;font-weight:700}
 .top{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px}
 .top b{font-size:1.06rem;font-stretch:108%}
 .top a{font-weight:700;text-decoration:none;white-space:nowrap;padding:12px 0}
-.floor{display:block;width:100%;height:clamp(190px,34vw,360px)}
+.floor{display:block;background:#6b4720;width:100%;height:clamp(190px,34vw,360px)}
 .new-board{animation:lay 1.5s .5s cubic-bezier(.2,.8,.2,1) backwards}
 @keyframes lay{from{transform:translateX(950px)}}
 .hero{padding-top:28px;padding-bottom:52px}
@@ -44,11 +44,11 @@ h3{font-size:1.2rem;line-height:1.25;font-weight:700}
 section{padding:56px 0}
 .services{background:var(--pale)}
 .services ul{margin-top:28px;border-top:1px solid var(--line)}
-.services li{display:grid;grid-template-columns:72px 1fr;gap:4px 18px;padding:22px 0;border-bottom:1px solid var(--line)}
+.services li{display:grid;grid-template-columns:72px 1fr;grid-template-rows:auto 1fr;gap:4px 18px;padding:22px 0;border-bottom:1px solid var(--line)}
 .services svg{width:72px;height:72px;border-radius:4px;grid-row:span 2}
 .services p{color:var(--soft)}
 .steps{margin-top:28px;display:grid;gap:26px;counter-reset:s}
-.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;column-gap:12px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;grid-template-rows:auto 1fr;column-gap:12px}
 .steps li:before{content:counter(s);font-weight:800;font-size:2rem;line-height:1;color:var(--green);grid-row:span 2}
 .steps p{color:var(--soft);margin-top:4px}
 .area{background:var(--green);color:#fff}
