@@ -1,0 +1,88 @@
+"""All the page wording."""
+
+FLOORS = [
+ dict(slug="hardwood", name="Hardwood", form="Hardwood", card="Solid and engineered", photo="hardwood", photo2="hardwood-kitchen",
+  title="Hardwood flooring installation and repair",
+  lead="Solid and engineered wood, laid new or repaired board by board so the rest of the floor can stay.",
+  about=["Solid hardwood is one piece of wood through its whole thickness, so it can be sanded and refinished several times over its life. It is usually nailed down over a wood subfloor.",
+         "Engineered hardwood has a real wood surface over a layered core. It moves less with humidity, which makes it the usual choice over concrete."],
+  install=["Nail-down, glue-down and floating installation", "Straight, diagonal and herringbone layouts", "New boards laced into an existing wood floor", "Baseboard, quarter round and thresholds"],
+  repair=["Scratched, cracked, stained or cupped boards replaced", "Gaps filled and squeaks tracked down", "Patches where a wall, vent or old hearth came out", "Sanding and refinishing to blend the repair"],
+  good="Living rooms, bedrooms, halls and kitchens. Not a good choice for full bathrooms or damp basements."),
+ dict(slug="vinyl-plank", name="Vinyl plank and LVT", form="Vinyl plank or LVT", card="Wood and stone looks", photo="vinyl", photo2="light-plank",
+  title="Vinyl plank and LVT installation and repair",
+  lead="Hard-wearing floors with a wood or stone look, for kitchens, basements, rentals and busy commercial spaces.",
+  about=["Luxury vinyl comes as click-together planks that float over the subfloor, or as planks and tiles that are glued down. The surface handles water well, which is why it suits kitchens, baths and basements.",
+         "Vinyl is thin and flexible, so bumps and dips underneath show through. Getting the subfloor flat is most of a good vinyl job."],
+  install=["Click-lock floating planks", "Glue-down plank and tile", "Subfloor patching and leveling before the floor goes in", "Transitions to tile, carpet and wood"],
+  repair=["Gouged or torn planks swapped out", "Lifting edges and corners re-secured", "Planks that have separated or lost their lock", "Loose glue-down tiles reset"],
+  good="Kitchens, bathrooms, basements, rentals, shops and offices."),
+ dict(slug="laminate", name="Laminate", form="Laminate", card="Tough surface, lower cost", photo="laminate", photo2="hero",
+  title="Laminate flooring installation and repair",
+  lead="A wood look with a hard, scratch-resistant surface, usually at a lower cost than hardwood.",
+  about=["Laminate is a printed wood pattern under a clear wear layer, on a dense fiberboard core. The boards click together and float over a thin underlayment.",
+         "The core swells if water gets into the joints. Many newer products resist spills for longer, but standing water is still the main thing that ruins laminate."],
+  install=["Floating click-together boards over underlayment", "Expansion gaps left at walls and fixed cabinets", "Door jambs undercut so the floor runs underneath", "Trim and transitions to finish the edges"],
+  repair=["Chipped or swollen boards replaced", "Open joints closed back up", "Soft or bouncy spots traced to the subfloor", "Loose transition strips refitted"],
+  good="Bedrooms, living rooms, home offices and hallways."),
+ dict(slug="tile", name="Tile", form="Tile", card="Porcelain, ceramic and stone", photo="tile", photo2="tile-level",
+  title="Floor tile installation and repair",
+  lead="Porcelain, ceramic and stone floors set flat and grouted clean, plus replacement of cracked and loose tile.",
+  about=["Tile can last for decades when what is under it is solid. Before any tile is set, the subfloor needs to be stiff, flat and covered with the right backer.",
+         "When tile cracks or grout keeps crumbling, movement below is often the reason. We look for the cause first, so the new tile does not crack in the same place."],
+  install=["Backer board and floor preparation", "Straight, diagonal and offset patterns", "Large-format tile set with leveling clips", "Grouting, sealing where needed, and edge trim"],
+  repair=["Cracked or chipped tiles cut out and replaced", "Loose and hollow-sounding tiles reset", "Missing or crumbling grout redone", "Matching from your spare tiles, if you kept any"],
+  good="Bathrooms, kitchens, entries, mudrooms and laundry rooms."),
+ dict(slug="carpet", name="Carpet", form="Carpet", card="Wall to wall and carpet tile", photo="carpet", photo2="carpet-bedroom",
+  title="Carpet installation and repair",
+  lead="Wall-to-wall carpet and carpet tile, and repairs for the seams, edges and patches that wear out first.",
+  about=["Wall-to-wall carpet is stretched over pad and hooked to tack strip around the edges. A good stretch is what keeps ripples from forming later.",
+         "Carpet tile is laid in squares. It is common in offices and basements because one stained or worn square can be swapped without touching the rest."],
+  install=["Wall-to-wall carpet over new pad", "Carpet tile for offices and basements", "Stairs, landings and closets", "Transitions at doorways"],
+  repair=["Burns, tears and pet damage patched", "Open seams closed", "Loose edges at doorways re-secured", "Worn carpet tiles swapped out"],
+  good="Bedrooms, stairs, family rooms and offices."),
+ dict(slug="refinishing-stairs", name="Refinishing and stairs", form="Hardwood", card="Sanding, stain and treads", photo="stairs", photo2="refinishing",
+  title="Hardwood refinishing and stairs",
+  lead="Bring a tired wood floor back, change its color, or make the stairs match the rooms around them.",
+  about=["Sanding takes off the old finish and the wear with it. The bare wood can then be stained or left natural, and sealed with a new finish.",
+         "Not every wood floor can be sanded. Some engineered boards have a surface too thin for it, and very old floors may have been sanded to their limit already. We check before recommending it."],
+  install=["Full sanding and refinishing", "Natural or stained color", "New wood treads and risers", "Railings and spindles refinished"],
+  repair=["Worn traffic paths and dull finish", "Scratches, water rings and pet stains", "Squeaky, loose or split treads", "New boards that need to blend with old ones"],
+  good="Solid hardwood, and engineered wood with a thick enough surface layer."),
+]
+
+PROBLEMS = [
+ ("scratches", "Scratches and worn finish", "Deep lines, dull paths", "Light scratches sit in the finish and can often be touched up. Deep ones that reach bare wood need sanding or a new board. On vinyl and laminate the pattern is only a thin layer, so the damaged plank is replaced."),
+ ("water", "Water damage", "Cupped, stained or swollen", "The leak has to be fixed and the floor dry before any repair starts. After that we can see which boards settle back, which need replacing, and whether the subfloor is still sound."),
+ ("cracked-tile", "Cracked or loose tile", "Broken tile, missing grout", "Single tiles can be cut out and replaced without redoing the room. If the cracks run in a line across several tiles, the floor underneath is probably moving, and that needs attention first."),
+ ("gaps", "Gaps and separating planks", "Open joints between boards", "Wood shrinks in dry winter air, so small gaps that close in summer are normal. Gaps that stay open can be filled. Floating planks that have come apart can often be closed back up if the locking edge is intact."),
+ ("squeaks", "Squeaks and soft spots", "Noise or bounce underfoot", "A squeak is usually wood rubbing on a nail or on another board. A soft spot points to the subfloor. Fastening what is loose cures most squeaks. Soft subfloor may need a section replaced."),
+ ("carpet-damage", "Carpet burns, seams and ripples", "Tears, loose edges", "Small burns and tears can be patched, ideally with a leftover piece or carpet from inside a closet. Open seams and loose edges can be re-secured, and ripples can often be stretched out."),
+ ("trim", "Trim and transitions", "Loose strips, damaged base", "Loose thresholds, missing quarter round and chipped baseboard are small jobs, but they make a good floor look unfinished and loose strips are easy to trip on."),
+]
+
+STEPS = [
+ ("Tell us about the job", "Call, text or send the estimate form. Photos and rough room sizes help a lot."),
+ ("Measure and look", "We check the room, the subfloor and what is there now, and talk through your options."),
+ ("Get a price", "You get a price for the work we talked about, and we settle on a day to start."),
+ ("The floor goes in", "We prepare the subfloor, install or repair the floor, and finish the edges and trim."),
+]
+
+FAQ = [
+ ("Can you repair part of a floor, or does it all need replacing?", "Often just the damaged part can be repaired. It depends on how far the damage goes and whether matching material can be found. If a repair would not hold up or would look wrong, we will say so."),
+ ("Will the repair match the rest of my floor?", "Leftover boards, tiles or carpet from the original job give the closest match, so check the basement and garage. Without them we look for the nearest product. Older floors change color with light and wear, so a new piece can stand out at first."),
+ ("Can you give a price from photos?", "Photos are enough to tell what kind of job it is, and sometimes enough for a rough idea of cost. Larger installations need to be measured in person."),
+ ("Can new flooring go over the old floor?", "Sometimes. Click-together vinyl and laminate can go over many hard floors if they are flat, solid and dry. Carpet comes out first. Door clearance and the height at the next room also matter."),
+ ("Which floor is best for a basement?", "Vinyl plank, tile and carpet tile all suit basements. Solid hardwood does not, because concrete holds moisture that makes the wood move."),
+ ("Can my hardwood be refinished?", "Most solid hardwood can. Engineered wood depends on how thick the top layer is. A look at a vent opening or doorway edge usually shows how much wood is left."),
+ ("How should I get the room ready?", "Clear small items, breakables and closet floors, and plan for pets to be elsewhere. Tell us about heavy furniture and appliances when you ask for the estimate so we can plan for them."),
+ ("Do you work on commercial spaces?", "Yes. We install and repair floors in homes and in commercial spaces such as offices and shops."),
+]
+
+GALLERY = [
+ ("hardwood", "wood", "Warm strip hardwood"), ("tile", "tile", "Checkerboard floor tile"), ("vinyl", "plank", "Pale plank, gray walls"),
+ ("herringbone", "wood", "Dark herringbone"), ("carpet", "carpet", "Light wall-to-wall carpet"), ("hardwood-kitchen", "wood", "Glossy hardwood in a kitchen"),
+ ("installation", "plank wood", "Light wide plank, open plan"), ("tile-bath", "tile", "Large gray bathroom tile"), ("stairs", "stairs wood", "Dark treads, white risers"),
+ ("hardwood-dark", "wood", "Dark plank, white trim"), ("carpet-bedroom", "carpet", "Beige bedroom carpet"), ("laminate", "plank", "Light brown plank"),
+ ("stairs-carpet", "stairs carpet wood", "Carpeted stairs, wood entry"), ("light-plank", "plank wood", "Pale wide plank"), ("bedroom-wood", "wood", "Hardwood with an area rug"),
+]
